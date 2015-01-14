@@ -1,1 +1,1 @@
-connect chassis ref selector to chassis drive set for connection to left and right drive speeds
+The Vi connects drive sets to drive speeds for left and right updating
