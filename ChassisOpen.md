@@ -1,1 +1,1 @@
-with connections to all wheels to open them.
+with connections to all four wheels to open them for use.
