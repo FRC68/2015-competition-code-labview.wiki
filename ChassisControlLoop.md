@@ -1,1 +1,1 @@
-This VI contains an infinite loop with a 50 ms wait. The loop updates the 4 motor drive from the DriveSpeedLeft and the DriveSpeedRight variables.
+This VI contains an infinite loop with a 50 ms wait. The loop updates the 4 motor drive from the [DriveSpeedLeft](https://github.com/FRC68/2015-competition-code-labview/wiki/DriveSpeedLeft) and the [DriveSpeedRight](https://github.com/FRC68/2015-competition-code-labview/wiki/DriveSpeedRight) variables.
