@@ -7,3 +7,5 @@
     + Rear Right:  Talon SRX CAN ID 2 (0010)
     + Front Left:  Talon SRX CAN ID 3 (0011)
     + Rear Left:   Talon SRX CAN ID 4 (0100)
+* Compressor
+    + Pneumatics Control Module 0
