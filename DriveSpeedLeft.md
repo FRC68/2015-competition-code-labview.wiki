@@ -1,0 +1,1 @@
+This variable is a single-process double that holds the requested speed for the left half of the drive. All interaction with the left half of the drive from the driver station or any other system on the robot should take place through this variable.
