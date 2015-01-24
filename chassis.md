@@ -21,3 +21,7 @@
 ## Chassis Library Controls
 * [ChassisRefs](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefs)
 
+## Chassis Library Variables
+* [DriveSpeedLeft](https://github.com/FRC68/2015-competition-code-labview/wiki/DriveSpeedLeft)
+* [DriveSpeedRight](https://github.com/FRC68/2015-competition-code-labview/wiki/DriveSpeedRight)
+
