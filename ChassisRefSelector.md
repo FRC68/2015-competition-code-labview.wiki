@@ -1,0 +1,1 @@
+This VI takes a ChassisRefs.ctl (enum) as an input, and returns a string. The string is the refnum name corresponding to the selected option in the input.
