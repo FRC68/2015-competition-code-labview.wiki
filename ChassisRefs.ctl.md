@@ -1,0 +1,1 @@
+This is a typedef for an enum with one element for each refnum name used in the chassis. The control is used in combination with the [ChassisRefSelector VI](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefSelector) to keep track of refnum names in order to reduce the possibility of typos in the code.
