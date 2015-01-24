@@ -15,3 +15,5 @@
 * [ChassisOpen](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisOpen)
 * [ChassisClose](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisClose)
 * [ChassisDisable](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisDisable)
+* [ChassisControlLoop](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisControlLoop)
+* [ChassisRefSelector](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefSelector)
