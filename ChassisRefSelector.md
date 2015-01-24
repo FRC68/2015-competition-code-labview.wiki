@@ -1,1 +1,1 @@
-This VI takes a [ChassisRefs.ctl](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefs.ctl) (enum) as an input, and returns a string. The string is the refnum name corresponding to the selected option in the input.
+This VI takes a [ChassisRefs.ctl](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefs) (enum) as an input, and returns a string. The string is the refnum name corresponding to the selected option in the input.
