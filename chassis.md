@@ -3,7 +3,7 @@
 ---
 ## Chassis Actuators
 * Drive Motors 
-    + Front Right: Talon SRX CAN address 1
-    + Rear Right:  Talon SRX CAN address 2
-    + Front Left:  Talon SRX CAN address 3
-    + Rear Left:   Talon SRX CAN address 4
+    + Front Right: Talon SRX CAN ID 1 (0001)
+    + Rear Right:  Talon SRX CAN ID 2 (0010)
+    + Front Left:  Talon SRX CAN ID 3 (0011)
+    + Rear Left:   Talon SRX CAN ID 4 (0100)
