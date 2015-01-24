@@ -1,1 +1,3 @@
-with connections to all four wheels to open them for use.
+# ChassisOpen
+---
+This VI opens the 4 motor drive and compressor and stores the refnum names.
