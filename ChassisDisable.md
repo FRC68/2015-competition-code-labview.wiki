@@ -1,1 +1,2 @@
-This Vi allows Tank drive to connect to Drive Speed left and right for disabling
+# ChassisDisable
+This VI writes 0 to the left and right speed variables, and stops the compressor.
