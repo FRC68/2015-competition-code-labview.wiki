@@ -1,1 +1,0 @@
-The Vi connects drive sets to drive speeds for left and right updating
