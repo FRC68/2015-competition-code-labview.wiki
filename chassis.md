@@ -17,3 +17,7 @@
 * [ChassisDisable](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisDisable)
 * [ChassisControlLoop](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisControlLoop)
 * [ChassisRefSelector](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefSelector)
+
+## Chassis Library Controls
+* [ChassisRefs](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisRefs)
+
