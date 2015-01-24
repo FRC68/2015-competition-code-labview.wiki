@@ -1,4 +1,5 @@
 # Chassis Library
+The chassis library controls everything that is not part of a manipulator (I.E. The drive and compressor).
 
 ---
 ## Chassis Actuators
