@@ -13,3 +13,5 @@
 
 ## Chassis Library VIs
 * [ChassisOpen](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisOpen)
+* [ChassisClose](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisClose)
+* [ChassisDisable](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisDisable)
