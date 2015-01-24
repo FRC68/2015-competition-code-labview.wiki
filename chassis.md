@@ -12,4 +12,4 @@
 
 
 ## Chassis Library VIs
-*[ChassisOpen](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisOpen)
+* [ChassisOpen](https://github.com/FRC68/2015-competition-code-labview/wiki/ChassisOpen)
