@@ -6,8 +6,8 @@ The chassis library controls everything that is not part of a manipulator (I.E. 
 * Drive Motors 
     + Front Left (DFL):  Talon SRX CAN ID 1 (0001)
     + Front Right (DFR): Talon SRX CAN ID 2 (0010)
-    + Rear Left (DRL):   Talon SRX CAN ID 3 (0100)
-    + Rear Right (DRR):  Talon SRX CAN ID 4 (0010)
+    + Rear Left (DRL):   Talon SRX CAN ID 3 (0011)
+    + Rear Right (DRR):  Talon SRX CAN ID 4 (0100)
     
     
 * Compressor
